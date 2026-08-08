@@ -119,11 +119,20 @@ Never commit credentials. See `.env.example`.
 | 0 Scaffold | Done |
 | 1 Data + shortcut probe | Done |
 | 2 Detector baselines + dual-stream | Done |
-| 3 Robustness + failure analysis | Next |
-| 3.5 ELA / recompression loop | Planned |
+| 3 Robustness + failure analysis | Done |
+| 3.5 ELA / recompression loop | Next |
 | 4 VLM field extraction | Planned |
 | 5 Pipeline + latency | Planned |
 | 6 Final write-up polish | Partial |
+
+### Robustness headline (Phase 3)
+
+| Model | Clean AUC | Worst-case AUC | Gap |
+|-------|----------:|---------------:|----:|
+| RGB-only Swin | 0.969 | 0.354 | 0.615 |
+| **Dual-stream** | **0.972** | **0.504** | **0.469** |
+
+Worst cell: strong **print–scan** simulation. Details in [`RESULTS.md`](RESULTS.md) and [`FAILURE_ANALYSIS.md`](FAILURE_ANALYSIS.md).
 
 ## License
 

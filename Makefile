@@ -21,7 +21,9 @@ train-detector:
 	$(PYTHON) -m docverify.train.train_detector --config configs/detector/dual_stream.yaml
 
 eval-robustness:
-	$(PYTHON) -m docverify.eval.robustness --config configs/robustness/perturbations.yaml
+	$(PYTHON) -m docverify.eval.robustness --config configs/robustness/perturbations.yaml --profile $${DOCVERIFY_PROFILE:-t4}
+	$(PYTHON) -m docverify.eval.plot_robustness
+	$(PYTHON) -m docverify.eval.failure_analysis --experiment dual_stream
 
 train-vlm:
 	$(PYTHON) -m docverify.vlm.train_lora --config configs/vlm/lora_r16.yaml
