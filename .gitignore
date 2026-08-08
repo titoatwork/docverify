@@ -39,6 +39,11 @@ artifacts/logs/**
 !artifacts/logs/*/result.json
 !artifacts/logs/robustness/
 !artifacts/logs/robustness/**
+!artifacts/logs/failure_stats.json
+!artifacts/figures/robustness/
+!artifacts/figures/robustness/**
+!artifacts/figures/failures/
+!artifacts/figures/failures/**
 
 # Checkpoints and experiment dumps
 *.pt
