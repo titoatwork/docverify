@@ -37,6 +37,8 @@ artifacts/logs/**
 !artifacts/logs/phase1_shortcut_probe.json
 !artifacts/logs/*/
 !artifacts/logs/*/result.json
+!artifacts/logs/robustness/
+!artifacts/logs/robustness/**
 
 # Checkpoints and experiment dumps
 *.pt
